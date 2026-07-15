@@ -1,0 +1,194 @@
+/* Custom Style Sheet for SmartTodo App */
+
+/* Import Outfit or Inter Font */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Glassmorphism Metric Cards */
+.metric-container {
+    display: flex;
+    gap: 1.2rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.metric-card {
+    flex: 1;
+    min-width: 200px;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 1.25rem;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Light Theme Card Overrides */
+[data-theme="light"] .metric-card {
+    background: rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(0, 0, 0, 0.08);
+    box-shadow: 0 4px 16px 0 rgba(0, 0, 0, 0.05);
+}
+
+.metric-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+}
+
+.metric-card.total::before {
+    background: linear-gradient(90deg, #3498db, #8e44ad);
+}
+
+.metric-card.completed::before {
+    background: linear-gradient(90deg, #2ecc71, #1abc9c);
+}
+
+.metric-card.pending::before {
+    background: linear-gradient(90deg, #f1c40f, #f39c12);
+}
+
+.metric-card.overdue::before {
+    background: linear-gradient(90deg, #e74c3c, #c0392b);
+}
+
+.metric-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(255, 255, 255, 0.15);
+    box-shadow: 0 12px 40px 0 rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="light"] .metric-card:hover {
+    border-color: rgba(0, 0, 0, 0.15);
+    box-shadow: 0 8px 24px 0 rgba(0, 0, 0, 0.08);
+}
+
+.metric-label {
+    font-size: 0.85rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #8892b0;
+    margin-bottom: 0.5rem;
+}
+
+[data-theme="light"] .metric-label {
+    color: #5c6275;
+}
+
+.metric-val {
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1;
+    margin-bottom: 0.25rem;
+    background: linear-gradient(120deg, #ffffff, #a8b2d1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+[data-theme="light"] .metric-val {
+    background: linear-gradient(120deg, #101726, #4e5668);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.metric-desc {
+    font-size: 0.75rem;
+    color: #64ffda;
+    font-weight: 500;
+}
+
+.metric-desc.danger {
+    color: #ff6b6b;
+}
+
+/* Custom Interactive List Elements */
+.todo-row {
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease;
+}
+
+.todo-row:hover {
+    background: rgba(255, 255, 255, 0.04);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Auth Cards styling overrides */
+.auth-container {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.02);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+/* Form Styles */
+div[data-testid="stForm"] {
+    background: rgba(255, 255, 255, 0.015) !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+    border-radius: 16px !important;
+    padding: 2rem !important;
+}
+
+/* Dashboard Header gradient banner */
+.dashboard-header {
+    background: linear-gradient(135deg, #1f4068, #162447);
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-theme="light"] .dashboard-header {
+    background: linear-gradient(135deg, #ebf4ff, #e2e8f0);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff;
+}
+
+[data-theme="light"] .dashboard-title {
+    color: #1a202c;
+}
+
+.dashboard-subtitle {
+    font-size: 0.95rem;
+    color: #8892b0;
+    margin-top: 4px;
+}
+
+[data-theme="light"] .dashboard-subtitle {
+    color: #4a5568;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeIn 0.4s ease-out forwards;
+}

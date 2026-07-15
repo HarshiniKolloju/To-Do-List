@@ -1,0 +1,42 @@
+[
+    {
+        "id": "ce24b3a5-28a4-4a5b-87c9-c99559cdfa93",
+        "task_id": "",
+        "action": "Registration",
+        "description": "User account created for harsh.",
+        "timestamp": "2026-07-15 08:03:45",
+        "username": "harsh"
+    },
+    {
+        "id": "6156b99a-45c9-4a50-a57d-50fe8f682294",
+        "task_id": "",
+        "action": "Login",
+        "description": "User harsh logged in successfully.",
+        "timestamp": "2026-07-15 08:04:16",
+        "username": "harsh"
+    },
+    {
+        "id": "15383f1d-460b-438a-926b-126f6b2e47d4",
+        "task_id": "c8a7ce11-ab92-4c67-b753-960633ae04e4",
+        "action": "Task Created",
+        "description": "Created task 'project' with priority 'High' and category 'Education'.",
+        "timestamp": "2026-07-15 08:06:02",
+        "username": "harsh"
+    },
+    {
+        "id": "d96f0f9c-4994-4950-8e99-60b767dc8e5e",
+        "task_id": "c8a7ce11-ab92-4c67-b753-960633ae04e4",
+        "action": "Task Completed",
+        "description": "Task 'project' marked as Completed.",
+        "timestamp": "2026-07-15 08:06:12",
+        "username": "harsh"
+    },
+    {
+        "id": "12499e9b-0cfa-448e-aa15-70394d791f9c",
+        "task_id": "3c7f7532-0966-4da8-9a65-69a99763429e",
+        "action": "Task Created",
+        "description": "Created task 'git' with priority 'High' and category 'Education'.",
+        "timestamp": "2026-07-15 08:07:02",
+        "username": "harsh"
+    }
+]

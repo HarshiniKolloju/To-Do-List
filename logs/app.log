@@ -1,0 +1,10 @@
+2026-07-15 08:00:33,123 [INFO] SmartTodo: SmartTodo initialized. Log level set to INFO
+2026-07-15 08:00:33,144 [INFO] SmartTodo.Database: Initialized database file: users.json
+2026-07-15 08:00:33,146 [INFO] SmartTodo.Database: Initialized database file: tasks.json
+2026-07-15 08:00:33,147 [INFO] SmartTodo.Database: Initialized database file: history.json
+2026-07-15 08:02:29,471 [INFO] SmartTodo: SmartTodo initialized. Log level set to INFO
+2026-07-15 08:03:45,833 [INFO] SmartTodo.Database: New user successfully registered: harsh
+2026-07-15 08:04:16,571 [INFO] SmartTodo.Auth: Successful login for user: harsh
+2026-07-15 08:06:02,365 [INFO] SmartTodo.Database: Saved new task: c8a7ce11-ab92-4c67-b753-960633ae04e4 for harsh
+2026-07-15 08:06:12,922 [INFO] SmartTodo.Database: Updated task: c8a7ce11-ab92-4c67-b753-960633ae04e4 for harsh
+2026-07-15 08:07:02,557 [INFO] SmartTodo.Database: Saved new task: 3c7f7532-0966-4da8-9a65-69a99763429e for harsh
